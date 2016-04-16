@@ -33,4 +33,18 @@ Then merge your feature branch with the development branch:
 ```````git push```````
 
 If you know that the merge is going to take a long time to fix: merge development into your feature branch, then merge your feature branch into development as described above.
- 
+
+
+## General commands
+`git status ` see which files you have created/modified/deleted and whether they're in your staging area.
+
+`git diff ` see the changes you have made since the last commit
+
+`gitk ` open a GUI to view git history
+
+`git add ` add files to your staging area. Using a `.` adds all files.
+
+`git rm ` remove a file from git.
+
+`git commit -m "Your Message"` commit the files in your staging area. Using the `-a` flag is basically a substitute for `git add` and `git rm`, i.e. you don't have to add or remove files before you commit. However, the `-a` flag does not include new files, i.e. you have to do `git add` on new files 
+
