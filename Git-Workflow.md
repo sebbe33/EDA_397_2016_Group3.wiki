@@ -46,5 +46,11 @@ If you know that the merge is going to take a long time to fix: merge developmen
 
 `git rm ` remove a file from git.
 
+`git checkout branchName ` to switch branches
+
+`git checkout --filepath ` to reset a file to its state in the latest commit
+
+`git branch -a ` show all branches
+
 `git commit -m "Your Message"` commit the files in your staging area. Using the `-a` flag is basically a substitute for `git add` and `git rm`, i.e. you don't have to add or remove files before you commit. However, the `-a` flag does not include new files, i.e. you have to do `git add` on new files 
 
